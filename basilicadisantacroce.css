@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Sans+Extra+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lexend+Mega:wght@100..900&display=swap');
+
+
+
+
+
+
+h1{
+
+font-family: "Fira Sans Extra Condensed", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+  color: #8B0000;
+  margin-bottom: 0;
+}
+
+h2{
+    font-family: "Lexend Mega", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal 
+
+
+ 
+  
+}
+
+h2{
+    font-family: "Lexend Mega", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  color: #8B0000;
+  margin-top: 20px;
+}
+
+.image-container{
+    height: 500px;                   
+    background-image: url('basilica.jpg'); 
+    background-size: cover;           
+    background-position: center;       
+    background-repeat: no-repeat;    
+}
+
+p{
+    font-family: "Roboto Mono", monospace;
+    font-weight: 400;
+    font-style: normal;
+    color: #333333;
+    line-height: 1.6;
+    }
+
+    .luoghi{
+    padding: 22px;
+    margin-top: 56px;
+    margin-bottom: 0;
+    color: white;
+    border-radius: 6px;
+    background: linear-gradient(to right, #e62929, #31335e);
+}

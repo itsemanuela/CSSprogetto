@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Carattere&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Prata&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap'); 
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+
+
+body{
+    background-color: #F5F5F5;
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    padding: 0;
+
+}
+
+h1{
+
+    font-family: 'Merriweather', serif; 
+    font-weight: 400;    
+    margin-bottom: 0; 
+    font-size: 64px;
+}
+
+h3{
+       font-family: "Roboto Mono", monospace; 
+    font-weight: 400; 
+    margin-top: 0; 
+    font-size: 24px;
+}
+
+h4{
+    font-family: 'Merriweather', serif; 
+    font-weight: 400;    
+    margin: 0 0 6px 0;
+    font-size: 20px;
+    }
+
+    .luoghi{
+    padding: 22px;
+    margin-top: 56px;
+    margin-bottom: 0;
+    color: white;
+    border-radius: 6px;
+    background: linear-gradient(to right, #0e8b00, #4290e4);
+}
+
+.image-container{
+                     
+    background-image: url(pontevecchio.jpg); 
+    background-size: cover;          
+    background-position: center;    
+    background-repeat: no-repeat;
+    height: 500px; 
+ }
+.curiosita {
+    padding: 20px;
+    margin-top: 20px;
+    background-color: white
+    
+}

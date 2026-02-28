@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend+Mega:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Marmelad&display=swap');
+
+
+
+
+
+h1{
+  font-family: "Lexend Mega", sans-serif;
+  font-optical-sizing: auto;
+  font-size: 40px;
+  font-weight: 400;
+  color:yellow
+  
+  }
+
+ h2 {
+  font-family: "Marmelad", sans-serif;
+  font-weight: 400;
+  color: orangered;
+  font-style: normal;
+}
+
+p{
+  font-family: "Marmelad", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 19px;
+ 
+}
+
+.image-container{
+    height: 500px;                   
+    background-image: url('pitti.jpg'); 
+    background-size: cover;           
+    background-position: center;       
+    background-repeat: no-repeat;  
+      
+}
+.luoghi{
+    padding: 22px;
+    margin-top: 56px;
+    margin-bottom: 0;
+    color: white;
+    border-radius: 6px;
+    background: linear-gradient(to right, #cd5d07, #FFD700);
+}
